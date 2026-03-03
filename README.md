@@ -1,46 +1,117 @@
-# Getting Started with Create React App
+# 🎓 Student Dashboard | AI-Powered Academic Portal
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A professional, **TypeScript-based React application** designed for university students to streamline academic management. This dashboard integrates real-time AI assistance with data visualization to provide a centralized hub for tracking subjects, grades, and semester progress.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Key Features
 
-### `npm start`
+### 🧠 Intelligent Academic Assistant
+* **Context-Aware Chat**: A floating AI chatbot powered by **OpenAI GPT-3.5-Turbo**.
+* **Live Data Injection**: The assistant "sees" your enrolled subjects and credit hours to provide personalized study advice and grade projections.
+* **Real-time Interaction**: Features an auto-scrolling interface and typing indicators for a fluid user experience.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### 📊 Performance Analytics
+* **Dynamic Progress Tracking**: Visualized data using **Chart.js**.
+* **Grade Distribution**: A pie chart showing the breakdown of your academic standing.
+* **Credit Load Analysis**: A bar chart comparing credit hours across all subjects to help prioritize workload.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### 🛠️ Course & Profile Management
+* **Subject Manager**: Add, view, and remove courses with specific credit hour values.
+* **Grade Assigner**: Search-optimized interface to quickly assign or update grades for enrolled subjects.
+* **Account Settings**: Modern, centered profile management for personal details and security credentials.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 💻 Tech Stack
 
-### `npm run build`
+| Category | Technology |
+| :--- | :--- |
+| **Frontend** | React 18, TypeScript |
+| **Routing** | React Router Dom v6 |
+| **Charts** | Chart.js & React-Chartjs-2 |
+| **AI Integration** | OpenAI API (Chat Completions) |
+| **Styling** | Modern Flexbox & CSS-in-JS |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🛠️ Installation & Setup
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+1. **Clone the Repo**
+   ```bash
+   git clone [https://github.com/yourusername/student-dashboard.git](https://github.com/yourusername/student-dashboard.git)
+   cd student-dashboard
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Gemini said
+Since we’ve built a robust, AI-integrated Student Dashboard with a modern UI and secure environment handling, here is the complete README.md file content.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+You can copy the block below and paste it directly into a file named README.md in your project's root directory.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Markdown
+# 🎓 Student Dashboard | AI-Powered Academic Portal
 
-## Learn More
+A professional, **TypeScript-based React application** designed for university students to streamline academic management. This dashboard integrates real-time AI assistance with data visualization to provide a centralized hub for tracking subjects, grades, and semester progress.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🚀 Key Features
+
+### 🧠 Intelligent Academic Assistant
+* **Context-Aware Chat**: A floating AI chatbot powered by **OpenAI GPT-3.5-Turbo**.
+* **Live Data Injection**: The assistant "sees" your enrolled subjects and credit hours to provide personalized study advice and grade projections.
+* **Real-time Interaction**: Features an auto-scrolling interface and typing indicators for a fluid user experience.
+
+### 📊 Performance Analytics
+* **Dynamic Progress Tracking**: Visualized data using **Chart.js**.
+* **Grade Distribution**: A pie chart showing the breakdown of your academic standing.
+* **Credit Load Analysis**: A bar chart comparing credit hours across all subjects to help prioritize workload.
+
+### 🛠️ Course & Profile Management
+* **Subject Manager**: Add, view, and remove courses with specific credit hour values.
+* **Grade Assigner**: Search-optimized interface to quickly assign or update grades for enrolled subjects.
+* **Account Settings**: Modern, centered profile management for personal details and security credentials.
+
+---
+
+## 💻 Tech Stack
+
+| Category | Technology |
+| :--- | :--- |
+| **Frontend** | React 18, TypeScript |
+| **Routing** | React Router Dom v6 |
+| **Charts** | Chart.js & React-Chartjs-2 |
+| **AI Integration** | OpenAI API (Chat Completions) |
+| **Styling** | Modern Flexbox & CSS-in-JS |
+
+
+
+---
+
+## 🛠️ Installation & Setup
+
+1. **Clone the Repo**
+   ```bash
+   git clone [https://github.com/yourusername/student-dashboard.git](https://github.com/yourusername/student-dashboard.git)
+   cd student-dashboard
+   
+---
+
+## 🔒 Security & Best Practices
+
+* **API Protection**: Implemented **Environment Variables (`.env`)** to ensure sensitive API keys are never hard-coded or pushed to public repositories, adhering to cybersecurity best practices.
+* **Type Safety**: Full **TypeScript** implementation ensures strict data integrity across `Subject` and `UserData` objects throughout the application lifecycle.
+* **UI Structure**: Utilizes a **fixed Sidebar and Header** layout with a centered content wrapper to provide a clean, professional, and distraction-free study environment.
+
+
+
+---
+
+## 👨‍💻 Developed By
+
+**Shahroz Imran** *BS Artificial Intelligence Student @ University of Central Punjab (2023–2027)*
+
+* **Expertise**: AI Automation, E-commerce, and Deep Learning.
+* **Focus**: Cybersecurity Enthusiast and Ethical Hacking Student.
+* **Experience**: Freelance AI Automation Expert and E-commerce Virtual Assistant.
