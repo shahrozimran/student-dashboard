@@ -1,4 +1,5 @@
 import React from "react";
+import logo from "./logo.png";
 
 type Props = {
   user?: string;
@@ -14,7 +15,9 @@ const Header = ({ user, setUser }: Props) => {
   return (
     <header style={styles.header}>
       <div style={styles.brandContainer}>
-        <span style={styles.icon}>🎓</span>
+        {/* Replaced the 🎓 emoji with your custom logo img */}
+        <img src={logo} alt="Student Dashboard Logo" style={styles.logoImage} />
+        
         <h2 style={styles.logoText}>
           Student Dashboard
           {user && <span style={styles.divider}> | </span>}
@@ -54,8 +57,11 @@ const styles: { [key: string]: React.CSSProperties } = {
     alignItems: "center",
     gap: "12px",
   },
-  icon: {
-    fontSize: "24px",
+  // New style for your logo image
+  logoImage: {
+    height: "45px", // Adjust height to keep the header sleek
+    width: "auto",
+    borderRadius: "8px", // Optional: matches your button rounding
   },
   logoText: {
     fontSize: "18px",
@@ -63,6 +69,8 @@ const styles: { [key: string]: React.CSSProperties } = {
     color: "#2D2D2D",
     margin: 0,
     letterSpacing: "-0.5px",
+    display: "flex",
+    alignItems: "center",
   },
   divider: {
     color: "#DDD",
@@ -70,7 +78,7 @@ const styles: { [key: string]: React.CSSProperties } = {
     fontWeight: "300",
   },
   welcomeText: {
-    color: "#C5B4A3", // Matching your theme accent
+    color: "#C5B4A3", 
     fontWeight: "500",
   },
   logoutButton: {
